@@ -1,0 +1,13 @@
+# Render.yaml para deploy Vite + React
+
+services:
+  - type: web
+    name: etiqueta-lucas-web
+    env: node
+    buildCommand: npm run build
+    startCommand: npm run preview
+    plan: free
+    envVars:
+      - key: NODE_VERSION
+        value: 18
+    staticPublishPath: dist
