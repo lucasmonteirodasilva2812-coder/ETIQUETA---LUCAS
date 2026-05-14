@@ -1,0 +1,1 @@
+ALTER TABLE public.remessas ADD COLUMN IF NOT EXISTS tipo TEXT;

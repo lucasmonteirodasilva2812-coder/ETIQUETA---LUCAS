@@ -1,0 +1,1 @@
+ALTER TABLE public.conferencias ADD COLUMN IF NOT EXISTS etiqueta_id text;

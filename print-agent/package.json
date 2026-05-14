@@ -1,0 +1,12 @@
+{
+  "name": "zebra-print-agent",
+  "version": "1.0.0",
+  "description": "Agente local para envio de ZPL direto para impressora Zebra via TCP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
